@@ -12,8 +12,9 @@ Lista viva. Formato: data de entrada · área · ação · responsável · prazo
 - 31/10 · Contas · Confirmar se todas as contas são mensais e como paga natação/karatê, internet, Unimed e contador · Rafaela · [A DEFINIR]
 - 31/10 · Contas · Todo dia 1º: abrir a lista "Pago?" do mês nos dois arquivos de contas; marcar quando a Rafaela disser que pagou · Claude · todo mês
 - 31/10 · Contexto · `contexto/context.md` preenchido com o que a Rafaela ditou · feito
-- 31/10 · Filho · Consultas a marcar e horário do karatê (18h ou 18h30): ver `filhos-familia/agora.md` (só neste computador) · Rafaela · [A DEFINIR]
-- 31/10 · Filho · Decidir se as atividades da semana do filho entram na agenda pessoal · Rafaela · [A DEFINIR]
-- 31/10 · Alimentação · Montar o cardápio simples com preparo no domingo · Rafaela + Claude · próximo assunto
+- 31/10 · Filho · Consultas a marcar: ver `filhos-familia/agora.md` (só neste computador) · Rafaela · [A DEFINIR]
+- 31/10 · Filho · Atividades da semana na agenda pessoal, sem o nome dele · feito
+- 31/10 · Filho · Duração de cada atividade (pus 1h) · Rafaela · [A DEFINIR]
+- 31/10 · Alimentação · Proposta de cardápio com preparo de domingo em `cardapio-compras/cardapio-base.md`, semana de 02 a 06/11 e compras na página · Rafaela aprova ou ajusta · 01/11
 - 31/10 · Escola · Confirmar o nome do app dos recados (Clip) e começar a mandar os recados ao cérebro · Rafaela · [A DEFINIR]
 - 31/10 · Limpeza · Quem faz e em que dias · Rafaela · [A DEFINIR]
