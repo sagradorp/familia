@@ -15,7 +15,7 @@ Apelido deste Fibo: [A CONFIRMAR].
 
 `rotina/` · `cardapio-compras/` · `filhos-familia/` · `casa-manutencao/` · `em-espera/` · `contas/`. Outras podem entrar depois. O negócio do marido mora em `../RAFAELA/negocio-marido`.
 
-## Página Casa (esqueleto aprovado em 31/10/2026)
+## Página Casa (uma página só, sem abas, desde 31/10/2026)
 
 | Parte | Pasta |
 |---|---|

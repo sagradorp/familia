@@ -27,6 +27,11 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .frase{font-family:var(--display);font-weight:600;font-size:18px;line-height:1.25;text-wrap:balance;max-width:52ch}
 .frase small{display:block;font-family:var(--body);font-weight:400;font-size:12px;color:#9DA9BA;margin-top:6px}
 @media (max-width:560px){ .faixa .in{grid-template-columns:1fr} .marca{font-size:34px} }
+.trocar{grid-column:1/-1;display:flex;gap:6px;flex-wrap:wrap;margin-bottom:6px}
+.trocar a{font-family:var(--display);font-size:12px;font-weight:600;color:#9DA9BA;text-decoration:none;padding:3px 10px;border:1px solid rgba(255,255,255,.18);border-radius:999px}
+.trocar a[aria-current]{color:#F2F5F9;border-color:var(--telha)}
+.trocar a[href]:hover{color:#F2F5F9;border-color:var(--telha)}
+.trocar a:focus-visible{outline:2px solid var(--telha);outline-offset:2px}
 .atalhos{background:var(--ink-2);position:sticky;top:env(safe-area-inset-top,0px);z-index:5}
 .atalhos .in{display:flex;gap:4px;overflow-x:auto}
 .atalhos a{font-family:var(--display);font-weight:600;font-size:13px;padding:12px 12px;color:#9DA9BA;text-decoration:none;white-space:nowrap;border-bottom:3px solid transparent}
@@ -104,6 +109,7 @@ form.pedido .linha{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
 </style>
 
 <header class="faixa"><div class="in">
+  <nav class="trocar" aria-label="Mundos do Fibo"><a href="https://claude.ai/artifact/RKBfCs1WQ7NfKgC3kvaAKx">← Fibo</a><a href="https://claude.ai/artifact/4xxMHAASeYsL7xWJuD5nW6">E&amp;P</a><a href="https://claude.ai/artifact/Tnbfwe9GHA8R2N68LaQ6iZ">Rafaela</a><a aria-current="page">Casa</a></nav>
   <div class="marca">Fibo <i>·</i> Casa<small>Família · só tua</small></div>
   <div class="frase">A semana da casa, a comida, a escola e o que está parado, numa página só.<small id="carimbo">Esperando o banco da página.</small></div>
 </div></header>
