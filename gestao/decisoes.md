@@ -9,3 +9,4 @@ Uma linha por decisão: data · decisão · quem · onde está escrito. Só deci
 - 31/10/2026 · Amigas, marido, vida social e hobbies moram em Rafaela; Casa só mostra os compromissos que mexem na rotina da família · Rafaela · `../RAFAELA/social/README.md`
 - 31/10/2026 · Página Casa vira uma página só, sem abas, com caixa de anotar em cada parte; Dinheiro sem caixa até a troca de conta · Rafaela · `gestao/casa.html`
 - 31/10/2026 · Dados do filho (horários, saúde) e valores do que está em espera ficam só neste computador · Rafaela · `.gitignore`
+- 13/11/2026 · Trava da troca de conta retirada: a página Casa está na conta pessoal do claude.ai e só a Rafaela vê; o aviso saiu da página. Continua valendo: dado de saúde e de menores não sai desta pasta, e dados do filho e valores em espera ficam só neste computador · Rafaela, chat · `CLAUDE.md`

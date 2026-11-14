@@ -2,7 +2,7 @@
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=Merriweather+Sans:wght@300;400;600;700&display=swap">
 <style>
-/* Layout: mesma família do Fibo (faixa escura, coluna de leitura), com cor própria: azul de azulejo e um vermelho de telha como sinal. Uma página só, sem abas: a semana no topo junta tudo o que tem data; abaixo, cada parte com a sua caixa de anotar. */
+/* Layout (02/11/2026): mesma família do Fibo (faixa escura), com cor própria: azul de azulejo e um vermelho de telha como sinal. Uma página só, sem abas, que usa a tela inteira: a semana e o cardápio ocupam a largura toda; compras, escola e casa ficam lado a lado; em espera e dinheiro, em duas colunas. Cada parte tem a sua caixa de anotar. */
 :root{
   --ink:#16243A; --ink-2:#1E3050; --bg:#F2F5F9; --card:#FFFFFF; --fg:#1A2433; --muted:#5F6B7D; --line:#D7DEE8; --soft:#E6ECF4;
   --acento:#2C5F94; --acento-escuro:#1E4670; --telha:#D9603F; --ok:#2E8A5F; --warn:#C9760A;
@@ -18,7 +18,7 @@
 html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 56px)}
 body{background:var(--bg);color:var(--fg);font-family:var(--body);font-size:14px;line-height:1.5;margin:0}
 body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--ink)}
-.in{max-width:1000px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.in{max-width:1480px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
 .faixa{background:var(--ink);color:#F2F5F9}
 .faixa .in{padding-block:22px 18px;display:grid;grid-template-columns:auto 1fr;gap:8px 28px;align-items:end}
 .marca{font-family:var(--display);font-weight:800;font-size:40px;line-height:.9;letter-spacing:-.03em}
@@ -91,8 +91,9 @@ form.caixa input[type=text]{flex:1 1 220px}
 .chip{display:inline-block;font-size:11px;font-weight:600;padding:0 8px;border-radius:999px;background:var(--soft);color:var(--acento-escuro);margin-right:6px}
 .setor{font-family:var(--display);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:10px 0 2px}
 .setor:first-child{margin-top:0}
-.duas{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:22px 16px;align-items:start}
-.duas>section.parte{padding-top:0}
+.duas,.tres{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:22px 20px;align-items:start;padding-top:22px}
+.duas>section.parte,.tres>section.parte{padding-top:0}
+@media (min-width:1100px){ .tres{grid-template-columns:repeat(3,minmax(0,1fr))} .duas{grid-template-columns:repeat(2,minmax(0,1fr))} }
 .dinheiro{display:grid;gap:8px}
 .dinheiro .bloco{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 14px;display:grid;grid-template-columns:150px 1fr;gap:12px;align-items:baseline}
 .dinheiro h3{font-family:var(--display);font-size:14px;margin:0}
@@ -109,7 +110,7 @@ form.pedido .linha{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
 </style>
 
 <header class="faixa"><div class="in">
-  <nav class="trocar" aria-label="Mundos do Fibo"><a href="https://claude.ai/artifact/RKBfCs1WQ7NfKgC3kvaAKx">← Fibo</a><a href="https://claude.ai/artifact/4xxMHAASeYsL7xWJuD5nW6">E&amp;P</a><a href="https://claude.ai/artifact/Tnbfwe9GHA8R2N68LaQ6iZ">Rafaela</a><a aria-current="page">Casa</a></nav>
+  <nav class="trocar" aria-label="Mundos do Fibo"><a href="https://claude.ai/artifact/UqzuviZbR6EGmCaNkyukWS">← Fibo</a><a href="https://claude.ai/artifact/PKWtYksMsJbBGGKHcqgeSN">E&amp;P</a><a href="https://claude.ai/artifact/2fM3sGFikiPHpMe8ypUdQm">Rafaela</a><a aria-current="page">Casa</a></nav>
   <div class="marca">Fibo <i>·</i> Casa<small>Família · só tua</small></div>
   <div class="frase">A semana da casa, a comida, a escola e o que está parado, numa página só.<small id="carimbo">Esperando o banco da página.</small></div>
 </div></header>
@@ -119,10 +120,9 @@ form.pedido .linha{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
 </div></nav>
 
 <main><div class="in">
-  <p class="aviso">Até a troca de conta (02 ou 03/11/2026), esta página fica na conta do suporte. Anota à vontade, mas sem nome das crianças, saúde ou valores de dinheiro; isso entra depois da troca.</p>
 
   <section class="parte" id="semana">
-    <h2>Semana <span id="semana-rotulo"></span></h2>
+    <h2>Próximos 7 dias <span id="semana-rotulo"></span></h2>
     <form class="caixa" data-secao="semana">
       <div class="linha">
         <input type="text" id="cx-se-t" name="t" placeholder="Rotina ou compromisso: faxina do banheiro, levar ao judô…" aria-label="Item da semana" required>
@@ -151,6 +151,7 @@ form.pedido .linha{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
     <p class="pasta">FAMILIA/cardapio-compras/</p>
   </section>
 
+  <div class="tres">
   <section class="parte" id="compras">
     <h2>Compras <span>marca o que já está no carrinho</span></h2>
     <form class="caixa" data-secao="compras">
@@ -164,8 +165,6 @@ form.pedido .linha{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
     <div class="lista" id="l-compras"></div>
     <div style="margin-top:8px;display:flex;gap:8px;flex-wrap:wrap"><button class="mini" id="copiar-compras" type="button">Copiar a lista</button><button class="mini" id="limpar-compras" type="button">Tirar os marcados</button></div>
   </section>
-
-  <div class="duas">
     <section class="parte" id="escola">
       <h2>Escola <span>datas, recados, o que organizar</span></h2>
       <form class="caixa" data-secao="escola">
@@ -197,6 +196,7 @@ form.pedido .linha{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
     </section>
   </div>
 
+  <div class="duas">
   <section class="parte" id="espera">
     <h2>Em espera <span>o que está guardado ou esperando alguma coisa</span></h2>
     <form class="caixa" data-secao="espera">
@@ -212,7 +212,7 @@ form.pedido .linha{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
   </section>
 
   <section class="parte" id="dinheiro">
-    <h2>Dinheiro <span>em texto, sem painel; os números entram depois da troca</span></h2>
+    <h2>Dinheiro <span>em texto, sem painel; cada número com a data de origem</span></h2>
     <div class="dinheiro">
       <div class="bloco"><h3>Acumulando</h3><p>Quanto está entrando na reserva e para quê.</p></div>
       <div class="bloco"><h3>Gastando demais</h3><p>Onde o gasto passou do esperado no mês, com a comparação.</p></div>
@@ -220,6 +220,7 @@ form.pedido .linha{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
     </div>
     <p class="pasta">Falta dizer de onde vêm os números: extrato, planilha ou app do banco. FAMILIA/contas/</p>
   </section>
+  </div>
 
   <div class="mudar">
     <h3>O que mudar nesta página</h3>
@@ -252,8 +253,8 @@ const SETORES=['Hortifrúti','Açougue e peixaria','Frios e laticínios','Mercea
 
 function semana(){
   const hoje=new Date(); hoje.setHours(0,0,0,0);
-  const seg=new Date(hoje); seg.setDate(hoje.getDate()-((hoje.getDay()+6)%7));
-  return ['seg','ter','qua','qui','sex','sáb','dom'].map((n,i)=>{ const d=new Date(seg); d.setDate(seg.getDate()+i); return {n,iso:iso(d)}; });
+  const N=['dom','seg','ter','qua','qui','sex','sáb'];
+  return Array.from({length:7},(_,i)=>{ const d=new Date(hoje); d.setDate(hoje.getDate()+i); return {n:N[d.getDay()],iso:iso(d)}; });
 }
 function item(t,detalhe){
   const feito=!!t.feito_em;

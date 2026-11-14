@@ -30,7 +30,7 @@ Amigas, marido, vida social e hobbies moram em `../RAFAELA/` (`social/`, `hobbie
 
 ## Regras deste mundo
 
-- A página deste mundo, Casa (https://claude.ai/artifact/VWmbNC2pWwVqXzZDpqiwWu, fonte `gestao/casa.html`), é só da Rafaela e nunca é compartilhada. Uma página só, com caixa de anotar em cada parte (banco da página: coleções `itens`, campo `secao`, e `pedidos`). Até a troca para a conta pessoal do claude.ai ela fica na conta do suporte: sem nome das crianças, saúde ou valores de dinheiro.
+- A página deste mundo, Casa (https://claude.ai/artifact/9eiZMLh4SVNPdcMBnTqmnB, fonte `gestao/casa.html`), é só da Rafaela e nunca é compartilhada. Uma página só, com caixa de anotar em cada parte (banco da página: coleções `itens`, campo `secao`, e `pedidos`). Está na conta pessoal do claude.ai desde 13/11/2026; a trava (sem nome das crianças, saúde ou valores de dinheiro) foi retirada pela Rafaela em 13/11/2026.
 - Dado de saúde e de menores não sai desta pasta.
 - Pode ler a agenda e as pendências da E&P para montar o dia da Rafaela; nunca escreve na pasta da E&P a partir daqui.
 
