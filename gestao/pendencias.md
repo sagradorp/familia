@@ -24,3 +24,6 @@ Lista viva. Formato: data de entrada · área · ação · responsável · prazo
 - 04/11 · Filho · RG marcado em dezembro (a Rafaela falou em 06/12, data a confirmar; não está na agenda pessoal). 06/12 é o último dia do Business & Wealth em Madrid. Ver se sai antes em Caxias: atendimento só com hora marcada, pelo site do IGP ou pelo 155 (planilha de postos do IGP, sem data) · Rafaela · 04/11
 - 04/11 · Filho · Formatura em Capão em 27/11: dia fechado na agenda pessoal desde 04/11; há um "Plantão" de 9h às 10h no mesmo dia · feito
 - 04/11 · Filho · Ver hotéis em Capão para a formatura · Rafaela · 04/11
+
+## 23/11/2026
+- 23/11 · Filho · Ir às lojas comprar camiseta branca, camiseta verde e bermuda branca para a formatura de 27/11 · Rafaela · 24/11 à tarde (na página da Casa, semana de 24/11)
