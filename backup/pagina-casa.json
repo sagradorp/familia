@@ -1,1 +1,420 @@
-{"pagina":"casa","exportado_em":"2026-12-17T11:39:08.462Z","colecoes":{"itens":[{"id":"c-0211","data":{"criado_em":"2026-10-31T23:20:00-03:00","dia":"2026-11-02","extra":"Almoço","feito_em":"","quando":"proposta do cérebro, 31/10/2026","secao":"cardapio","texto":"Frango assado, arroz, feijão, batata e cenoura assadas, salada"}},{"id":"c-0311","data":{"criado_em":"2026-10-31T23:20:00-03:00","dia":"2026-11-03","extra":"Almoço","feito_em":"","quando":"proposta do cérebro, 31/10/2026","secao":"cardapio","texto":"Massa com molho vermelho (com ou sem carne moída), salada"}},{"id":"c-0411","data":{"criado_em":"2026-10-31T23:20:00-03:00","dia":"2026-11-04","extra":"Almoço","feito_em":"","quando":"proposta do cérebro, 31/10/2026","secao":"cardapio","texto":"Bife, arroz, lentilha, cenoura ralada"}},{"id":"c-0511","data":{"criado_em":"2026-10-31T23:20:00-03:00","dia":"2026-11-05","extra":"Almoço","feito_em":"","quando":"proposta do cérebro, 31/10/2026","secao":"cardapio","texto":"Peixe no forno (do freezer), arroz ou batata, salada"}},{"id":"c-0611","data":{"criado_em":"2026-10-31T23:20:00-03:00","dia":"2026-11-06","extra":"Almoço","feito_em":"","quando":"proposta do cérebro, 31/10/2026","secao":"cardapio","texto":"Massa com bacon ou carbonara (separar uma parte antes do ovo)"}},{"id":"c-documentos-filho","data":{"criado_em":"2026-11-04T10:00:00-03:00","dia":"2026-11-04","extra":"Documentos","feito_em":"","quando":"Rafaela, 04/11/2026","secao":"casa","texto":"Ver o status da documentação da cidadania; depois apostilar; ver se o RG sai mais rápido em Caxias (marcado em dezembro, data a confirmar)"}},{"id":"e-formatura","data":{"criado_em":"2026-11-04T10:00:00-03:00","dia":"2026-11-27","extra":"Formatura","feito_em":"2026-11-14","quando":"Rafaela, 04/11/2026","secao":"escola","texto":"Formatura do filho em Capão: dia fechado na agenda"}},{"id":"e-hotel-capao","data":{"criado_em":"2026-11-04T10:00:00-03:00","dia":"2026-11-04","extra":"Formatura","feito_em":"2026-11-13","quando":"Rafaela, 04/11/2026","secao":"escola","texto":"Ver hotéis em Capão para a formatura: noites de 27 e 28/11, dois apartamentos"}},{"id":"i-cardapio-domingo","data":{"criado_em":"2026-10-31T22:50:00-03:00","dia":"","extra":"Ideia","feito_em":"","quando":"31/10/2026, sessão com o cérebro","secao":"casa","texto":"Cardápio simples com preparo no domingo, para tirar o peso do almoço do Fabiano"}},{"id":"i-carro","data":{"criado_em":"2026-10-31T22:50:00-03:00","dia":"","extra":"juntar o que falta (valor fica fora da página)","feito_em":"","quando":"31/10/2026, sessão com o cérebro","secao":"espera","texto":"Trocar de carro"}},{"id":"i-casa-nova","data":{"criado_em":"2026-10-31T22:50:00-03:00","dia":"","extra":"juntar o que falta (valor fica fora da página)","feito_em":"","quando":"31/10/2026, sessão com o cérebro","secao":"espera","texto":"Trocar de casa (futuro)"}},{"id":"i-formatura-roupas-2026-11-24","data":{"criado_em":"2026-11-23T23:30:00-03:00","dia":"2026-11-24","extra":"tarde","feito_em":"","quando":"23/11/2026","secao":"semana","texto":"Lojas: camiseta branca, camiseta verde e bermuda branca para a formatura (27/11)"}},{"id":"i1793897752285","data":{"criado_em":"2026-11-05T16:55:52.285Z","dia":"2026-11-12","extra":"Manutenção","feito_em":"","quando":"05/11/2026 às 13h55","secao":"casa","texto":"Manutençao da Bike e comprar nova bike"}},{"id":"i1793897805025","data":{"criado_em":"2026-11-05T16:56:45.025Z","dia":"","extra":"Data","feito_em":"2026-11-14","quando":"05/11/2026 às 13h56","secao":"escola","texto":"11/11 tem a janta dos formandos - pensar prato salgado até 10/11"}},{"id":"i1793897818683","data":{"criado_em":"2026-11-05T16:56:58.683Z","dia":"2026-11-12","extra":"Data","feito_em":"","quando":"05/11/2026 às 13h56","secao":"escola","texto":"lebar livros para a escola"}},{"id":"i1794687543527","data":{"criado_em":"2026-11-14T20:19:03.527Z","dia":"2026-11-23","extra":"Alimentação","feito_em":"","quando":"14/11/2026 às 17h19","secao":"semana","texto":"Lanche Miguehl Frutas"}},{"id":"i1795032000000","data":{"criado_em":"2026-11-18T21:00:00.000Z","dia":"2026-11-18","extra":"Mãe","feito_em":"","quando":"18/11/2026 (pedido no Fibo)","secao":"semana","texto":"Ver com a mãe o fechamento da fatura da internet dela"}},{"id":"k-bacon","data":{"criado_em":"2026-10-31T23:20:00-03:00","dia":"","extra":"Frios e laticínios","feito_em":"","quando":"do cardápio de 31/10/2026","secao":"compras","texto":"Bacon"}},{"id":"k-batata","data":{"criado_em":"2026-10-31T23:20:00-03:00","dia":"","extra":"Hortifrúti","feito_em":"","quando":"do cardápio de 31/10/2026","secao":"compras","texto":"Batata"}},{"id":"k-beterraba","data":{"criado_em":"2026-10-31T23:20:00-03:00","dia":"","extra":"Hortifrúti","feito_em":"","quando":"do cardápio de 31/10/2026","secao":"compras","texto":"Beterraba"}},{"id":"k-bife","data":{"criado_em":"2026-10-31T23:20:00-03:00","dia":"","extra":"Açougue e peixaria","feito_em":"","quando":"do cardápio de 31/10/2026","secao":"compras","texto":"Carne para bife"}},{"id":"k-bolo","data":{"criado_em":"2026-10-31T23:20:00-03:00","dia":"","extra":"Lanches","feito_em":"","quando":"do cardápio de 31/10/2026","secao":"compras","texto":"Ingredientes do bolo dos lanches"}},{"id":"k-cenoura","data":{"criado_em":"2026-10-31T23:20:00-03:00","dia":"","extra":"Hortifrúti","feito_em":"","quando":"do cardápio de 31/10/2026","secao":"compras","texto":"Cenoura"}},{"id":"k-folhas","data":{"criado_em":"2026-10-31T23:20:00-03:00","dia":"","extra":"Hortifrúti","feito_em":"","quando":"do cardápio de 31/10/2026","secao":"compras","texto":"Folhas para salada"}},{"id":"k-frango","data":{"criado_em":"2026-10-31T23:20:00-03:00","dia":"","extra":"Açougue e peixaria","feito_em":"","quando":"do cardápio de 31/10/2026","secao":"compras","texto":"Frango (coxa e sobrecoxa ou peito)"}},{"id":"k-frutas","data":{"criado_em":"2026-10-31T23:20:00-03:00","dia":"","extra":"Hortifrúti","feito_em":"","quando":"do cardápio de 31/10/2026","secao":"compras","texto":"Frutas para o lanche da tarde"}},{"id":"k-graos","data":{"criado_em":"2026-10-31T23:20:00-03:00","dia":"","extra":"Mercearia","feito_em":"","quando":"do cardápio de 31/10/2026","secao":"compras","texto":"Arroz, feijão e lentilha (conferir o que tem)"}},{"id":"k-massa","data":{"criado_em":"2026-10-31T23:20:00-03:00","dia":"","extra":"Mercearia","feito_em":"","quando":"do cardápio de 31/10/2026","secao":"compras","texto":"Massa e tomate pelado ou passata"}},{"id":"k-moida","data":{"criado_em":"2026-10-31T23:20:00-03:00","dia":"","extra":"Açougue e peixaria","feito_em":"","quando":"do cardápio de 31/10/2026","secao":"compras","texto":"Carne moída"}},{"id":"k-peixe","data":{"criado_em":"2026-10-31T23:20:00-03:00","dia":"","extra":"Açougue e peixaria","feito_em":"","quando":"do cardápio de 31/10/2026","secao":"compras","texto":"Peixe congelado"}},{"id":"k-tomate","data":{"criado_em":"2026-10-31T23:20:00-03:00","dia":"","extra":"Hortifrúti","feito_em":"","quando":"do cardápio de 31/10/2026","secao":"compras","texto":"Tomate, cebola e alho"}},{"id":"s-preparo-0111","data":{"criado_em":"2026-10-31T23:20:00-03:00","dia":"2026-11-01","extra":"Alimentação","feito_em":"","quando":"proposta do cérebro, 31/10/2026","secao":"semana","texto":"Preparo de domingo (2h30): frango e batata no forno, arroz, feijão, molho, saladas"}}],"pedidos":[],"execucoes":[]},"contagem":{"itens":32,"pedidos":0,"execucoes":0},"total":32}
+{
+ "pagina": "casa",
+ "exportado_em": "2026-12-18T02:16:51.719Z",
+ "colecoes": {
+  "itens": [
+   {
+    "id": "c-0211",
+    "data": {
+     "criado_em": "2026-10-31T23:20:00-03:00",
+     "dia": "2026-11-02",
+     "extra": "Almoço",
+     "feito_em": "",
+     "quando": "proposta do cérebro, 31/10/2026",
+     "secao": "cardapio",
+     "texto": "Frango assado, arroz, feijão, batata e cenoura assadas, salada"
+    }
+   },
+   {
+    "id": "c-0311",
+    "data": {
+     "criado_em": "2026-10-31T23:20:00-03:00",
+     "dia": "2026-11-03",
+     "extra": "Almoço",
+     "feito_em": "",
+     "quando": "proposta do cérebro, 31/10/2026",
+     "secao": "cardapio",
+     "texto": "Massa com molho vermelho (com ou sem carne moída), salada"
+    }
+   },
+   {
+    "id": "c-0411",
+    "data": {
+     "criado_em": "2026-10-31T23:20:00-03:00",
+     "dia": "2026-11-04",
+     "extra": "Almoço",
+     "feito_em": "",
+     "quando": "proposta do cérebro, 31/10/2026",
+     "secao": "cardapio",
+     "texto": "Bife, arroz, lentilha, cenoura ralada"
+    }
+   },
+   {
+    "id": "c-0511",
+    "data": {
+     "criado_em": "2026-10-31T23:20:00-03:00",
+     "dia": "2026-11-05",
+     "extra": "Almoço",
+     "feito_em": "",
+     "quando": "proposta do cérebro, 31/10/2026",
+     "secao": "cardapio",
+     "texto": "Peixe no forno (do freezer), arroz ou batata, salada"
+    }
+   },
+   {
+    "id": "c-0611",
+    "data": {
+     "criado_em": "2026-10-31T23:20:00-03:00",
+     "dia": "2026-11-06",
+     "extra": "Almoço",
+     "feito_em": "",
+     "quando": "proposta do cérebro, 31/10/2026",
+     "secao": "cardapio",
+     "texto": "Massa com bacon ou carbonara (separar uma parte antes do ovo)"
+    }
+   },
+   {
+    "id": "c-documentos-filho",
+    "data": {
+     "criado_em": "2026-11-04T10:00:00-03:00",
+     "dia": "2026-11-04",
+     "extra": "Documentos",
+     "feito_em": "",
+     "quando": "Rafaela, 04/11/2026",
+     "secao": "casa",
+     "texto": "Ver o status da documentação da cidadania; depois apostilar; ver se o RG sai mais rápido em Caxias (marcado em dezembro, data a confirmar)"
+    }
+   },
+   {
+    "id": "e-formatura",
+    "data": {
+     "criado_em": "2026-11-04T10:00:00-03:00",
+     "dia": "2026-11-27",
+     "extra": "Formatura",
+     "feito_em": "2026-11-14",
+     "quando": "Rafaela, 04/11/2026",
+     "secao": "escola",
+     "texto": "Formatura do filho em Capão: dia fechado na agenda"
+    }
+   },
+   {
+    "id": "e-hotel-capao",
+    "data": {
+     "criado_em": "2026-11-04T10:00:00-03:00",
+     "dia": "2026-11-04",
+     "extra": "Formatura",
+     "feito_em": "2026-11-13",
+     "quando": "Rafaela, 04/11/2026",
+     "secao": "escola",
+     "texto": "Ver hotéis em Capão para a formatura: noites de 27 e 28/11, dois apartamentos"
+    }
+   },
+   {
+    "id": "i-cardapio-domingo",
+    "data": {
+     "criado_em": "2026-10-31T22:50:00-03:00",
+     "dia": "",
+     "extra": "Ideia",
+     "feito_em": "",
+     "quando": "31/10/2026, sessão com o cérebro",
+     "secao": "casa",
+     "texto": "Cardápio simples com preparo no domingo, para tirar o peso do almoço do Fabiano"
+    }
+   },
+   {
+    "id": "i-carro",
+    "data": {
+     "criado_em": "2026-10-31T22:50:00-03:00",
+     "dia": "",
+     "extra": "juntar o que falta (valor fica fora da página)",
+     "feito_em": "",
+     "quando": "31/10/2026, sessão com o cérebro",
+     "secao": "espera",
+     "texto": "Trocar de carro"
+    }
+   },
+   {
+    "id": "i-casa-nova",
+    "data": {
+     "criado_em": "2026-10-31T22:50:00-03:00",
+     "dia": "",
+     "extra": "juntar o que falta (valor fica fora da página)",
+     "feito_em": "",
+     "quando": "31/10/2026, sessão com o cérebro",
+     "secao": "espera",
+     "texto": "Trocar de casa (futuro)"
+    }
+   },
+   {
+    "id": "i-formatura-roupas-2026-11-24",
+    "data": {
+     "criado_em": "2026-11-23T23:30:00-03:00",
+     "dia": "2026-11-24",
+     "extra": "tarde",
+     "feito_em": "",
+     "quando": "23/11/2026",
+     "secao": "semana",
+     "texto": "Lojas: camiseta branca, camiseta verde e bermuda branca para a formatura (27/11)"
+    }
+   },
+   {
+    "id": "i1793897752285",
+    "data": {
+     "criado_em": "2026-11-05T16:55:52.285Z",
+     "dia": "2026-11-12",
+     "extra": "Manutenção",
+     "feito_em": "",
+     "quando": "05/11/2026 às 13h55",
+     "secao": "casa",
+     "texto": "Manutençao da Bike e comprar nova bike"
+    }
+   },
+   {
+    "id": "i1793897805025",
+    "data": {
+     "criado_em": "2026-11-05T16:56:45.025Z",
+     "dia": "",
+     "extra": "Data",
+     "feito_em": "2026-11-14",
+     "quando": "05/11/2026 às 13h56",
+     "secao": "escola",
+     "texto": "11/11 tem a janta dos formandos - pensar prato salgado até 10/11"
+    }
+   },
+   {
+    "id": "i1793897818683",
+    "data": {
+     "criado_em": "2026-11-05T16:56:58.683Z",
+     "dia": "2026-11-12",
+     "extra": "Data",
+     "feito_em": "",
+     "quando": "05/11/2026 às 13h56",
+     "secao": "escola",
+     "texto": "lebar livros para a escola"
+    }
+   },
+   {
+    "id": "i1794687543527",
+    "data": {
+     "criado_em": "2026-11-14T20:19:03.527Z",
+     "dia": "2026-11-23",
+     "extra": "Alimentação",
+     "feito_em": "",
+     "quando": "14/11/2026 às 17h19",
+     "secao": "semana",
+     "texto": "Lanche Miguehl Frutas"
+    }
+   },
+   {
+    "id": "i1795032000000",
+    "data": {
+     "criado_em": "2026-11-18T21:00:00.000Z",
+     "dia": "2026-11-18",
+     "extra": "Mãe",
+     "feito_em": "",
+     "quando": "18/11/2026 (pedido no Fibo)",
+     "secao": "semana",
+     "texto": "Ver com a mãe o fechamento da fatura da internet dela"
+    }
+   },
+   {
+    "id": "k-bacon",
+    "data": {
+     "criado_em": "2026-10-31T23:20:00-03:00",
+     "dia": "",
+     "extra": "Frios e laticínios",
+     "feito_em": "",
+     "quando": "do cardápio de 31/10/2026",
+     "secao": "compras",
+     "texto": "Bacon"
+    }
+   },
+   {
+    "id": "k-batata",
+    "data": {
+     "criado_em": "2026-10-31T23:20:00-03:00",
+     "dia": "",
+     "extra": "Hortifrúti",
+     "feito_em": "",
+     "quando": "do cardápio de 31/10/2026",
+     "secao": "compras",
+     "texto": "Batata"
+    }
+   },
+   {
+    "id": "k-beterraba",
+    "data": {
+     "criado_em": "2026-10-31T23:20:00-03:00",
+     "dia": "",
+     "extra": "Hortifrúti",
+     "feito_em": "",
+     "quando": "do cardápio de 31/10/2026",
+     "secao": "compras",
+     "texto": "Beterraba"
+    }
+   },
+   {
+    "id": "k-bife",
+    "data": {
+     "criado_em": "2026-10-31T23:20:00-03:00",
+     "dia": "",
+     "extra": "Açougue e peixaria",
+     "feito_em": "",
+     "quando": "do cardápio de 31/10/2026",
+     "secao": "compras",
+     "texto": "Carne para bife"
+    }
+   },
+   {
+    "id": "k-bolo",
+    "data": {
+     "criado_em": "2026-10-31T23:20:00-03:00",
+     "dia": "",
+     "extra": "Lanches",
+     "feito_em": "",
+     "quando": "do cardápio de 31/10/2026",
+     "secao": "compras",
+     "texto": "Ingredientes do bolo dos lanches"
+    }
+   },
+   {
+    "id": "k-cenoura",
+    "data": {
+     "criado_em": "2026-10-31T23:20:00-03:00",
+     "dia": "",
+     "extra": "Hortifrúti",
+     "feito_em": "",
+     "quando": "do cardápio de 31/10/2026",
+     "secao": "compras",
+     "texto": "Cenoura"
+    }
+   },
+   {
+    "id": "k-folhas",
+    "data": {
+     "criado_em": "2026-10-31T23:20:00-03:00",
+     "dia": "",
+     "extra": "Hortifrúti",
+     "feito_em": "",
+     "quando": "do cardápio de 31/10/2026",
+     "secao": "compras",
+     "texto": "Folhas para salada"
+    }
+   },
+   {
+    "id": "k-frango",
+    "data": {
+     "criado_em": "2026-10-31T23:20:00-03:00",
+     "dia": "",
+     "extra": "Açougue e peixaria",
+     "feito_em": "",
+     "quando": "do cardápio de 31/10/2026",
+     "secao": "compras",
+     "texto": "Frango (coxa e sobrecoxa ou peito)"
+    }
+   },
+   {
+    "id": "k-frutas",
+    "data": {
+     "criado_em": "2026-10-31T23:20:00-03:00",
+     "dia": "",
+     "extra": "Hortifrúti",
+     "feito_em": "",
+     "quando": "do cardápio de 31/10/2026",
+     "secao": "compras",
+     "texto": "Frutas para o lanche da tarde"
+    }
+   },
+   {
+    "id": "k-graos",
+    "data": {
+     "criado_em": "2026-10-31T23:20:00-03:00",
+     "dia": "",
+     "extra": "Mercearia",
+     "feito_em": "",
+     "quando": "do cardápio de 31/10/2026",
+     "secao": "compras",
+     "texto": "Arroz, feijão e lentilha (conferir o que tem)"
+    }
+   },
+   {
+    "id": "k-massa",
+    "data": {
+     "criado_em": "2026-10-31T23:20:00-03:00",
+     "dia": "",
+     "extra": "Mercearia",
+     "feito_em": "",
+     "quando": "do cardápio de 31/10/2026",
+     "secao": "compras",
+     "texto": "Massa e tomate pelado ou passata"
+    }
+   },
+   {
+    "id": "k-moida",
+    "data": {
+     "criado_em": "2026-10-31T23:20:00-03:00",
+     "dia": "",
+     "extra": "Açougue e peixaria",
+     "feito_em": "",
+     "quando": "do cardápio de 31/10/2026",
+     "secao": "compras",
+     "texto": "Carne moída"
+    }
+   },
+   {
+    "id": "k-peixe",
+    "data": {
+     "criado_em": "2026-10-31T23:20:00-03:00",
+     "dia": "",
+     "extra": "Açougue e peixaria",
+     "feito_em": "",
+     "quando": "do cardápio de 31/10/2026",
+     "secao": "compras",
+     "texto": "Peixe congelado"
+    }
+   },
+   {
+    "id": "k-tomate",
+    "data": {
+     "criado_em": "2026-10-31T23:20:00-03:00",
+     "dia": "",
+     "extra": "Hortifrúti",
+     "feito_em": "",
+     "quando": "do cardápio de 31/10/2026",
+     "secao": "compras",
+     "texto": "Tomate, cebola e alho"
+    }
+   },
+   {
+    "id": "s-preparo-0111",
+    "data": {
+     "criado_em": "2026-10-31T23:20:00-03:00",
+     "dia": "2026-11-01",
+     "extra": "Alimentação",
+     "feito_em": "",
+     "quando": "proposta do cérebro, 31/10/2026",
+     "secao": "semana",
+     "texto": "Preparo de domingo (2h30): frango e batata no forno, arroz, feijão, molho, saladas"
+    }
+   }
+  ],
+  "pedidos": [],
+  "execucoes": [
+   {
+    "id": "backup-2026-12-17",
+    "data": {
+     "commit": "77dc9748146a065b2b28c2da3b68c28ed8ecb6c7",
+     "completo": true,
+     "conferencia_ok": true,
+     "contagem": {
+      "execucoes": 0,
+      "itens": 32,
+      "pedidos": 0
+     },
+     "em": "2026-12-17T11:45:00Z",
+     "faltam": 0,
+     "ramo": "claude/backup",
+     "repositorio": "sagradorp/familia",
+     "tipo": "backup",
+     "total": 32
+    }
+   }
+  ]
+ },
+ "contagem": {
+  "itens": 32,
+  "pedidos": 0,
+  "execucoes": 1
+ },
+ "total": 33
+}
